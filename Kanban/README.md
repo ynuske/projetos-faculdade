@@ -34,12 +34,7 @@ Nenhuma biblioteca externa é necessária: o projeto usa apenas a biblioteca pad
 
 ### Passo a passo
 
-```bash
-# 1. Clone o repositório
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-cd NOME-DO-REPOSITORIO
-
-# 2. Execute o programa
+ Execute o programa
 python ui_kanban.py
 ```
 
@@ -202,37 +197,4 @@ As tarefas são salvas em `quadro_kanban.json`. O campo `tipo` indica qual class
 
 > O arquivo é criado na pasta em que o programa é executado. Para começar do zero, basta apagá-lo.
 
-## ⚠️ Limitações conhecidas
 
-- Se o arquivo JSON estiver corrompido, o programa abre com o quadro vazio e o próximo salvamento sobrescreve o arquivo antigo.
-- O prazo é guardado como texto (`dd/mm/aaaa`): é validado, mas ainda não é usado para ordenar tarefas ou destacar atrasos.
-- O status é uma string; um valor inválido no JSON faz a tarefa não aparecer em nenhuma coluna.
-- Não há opção de desfazer: a exclusão é definitiva (há apenas a confirmação).
-
-## 🛣️ Ideias para o futuro
-
-- [ ] Backup automático do JSON antes de sobrescrever
-- [ ] Guardar o prazo como `date` e destacar tarefas atrasadas
-- [ ] Ordenar os cartões pelo peso da prioridade (o campo `peso` já existe)
-- [ ] Usar `Enum` para os status
-- [ ] Arrastar e soltar cartões entre colunas
-- [ ] Busca e filtro por prioridade
-- [ ] Testes automatizados para as classes do modelo (`unittest` ou `pytest`)
-
-## 🤝 Contribuindo
-
-Sugestões e melhorias são bem-vindas! Para contribuir:
-
-1. Faça um *fork* do projeto
-2. Crie uma branch: `git checkout -b minha-melhoria`
-3. Faça o *commit*: `git commit -m "Adiciona minha melhoria"`
-4. Envie para o repositório: `git push origin minha-melhoria`
-5. Abra um *Pull Request*
-
-## 📄 Licença
-
-Defina aqui a licença do projeto (por exemplo, [MIT](https://choosealicense.com/licenses/mit/)).
-
-## 👤 Autor
-
-Desenvolvido por **SEU NOME** · [GitHub](https://github.com/SEU-USUARIO)
